@@ -31,10 +31,10 @@ This project examines whether Super PAC independent expenditures are associated 
 - **Models:** Linear Regression (R² = 0.143) and Logistic Regression (Accuracy = 67%)
 
 ## Files
-├── Main_Notebook.ipynb        # Full analysis with narrative
-├── SQL_Queries_SuperPAC.ipynb # Standalone SQL queries file
-├── SuperPAC_Presentation.pptx # Presentation slides
-└── README.md
+1) Main_Notebook.ipynb        # Full analysis with narrative
+2) SQL_Queries_SuperPAC.ipynb # Standalone SQL queries file
+3) SuperPAC_Presentation.pptx # Presentation slides
+4) README.md
 
 ## Tools
 Python · SQL · SQLite · pandas · matplotlib · scikit-learn · Tableau
